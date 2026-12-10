@@ -1,0 +1,80 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>重力擂台 · 百卡牌對決 | 首頁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">重力擂台</div>
+    <nav class="navbar">
+      <a href="index.html" class="active">首頁</a>
+      <a href="products.html">遊戲介紹</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>重力擂台 · 百卡牌對決</h1>
+        <p class="hero-sub">空中競技場，把對手打出擂台邊緣即可獲勝。<br>擊飛百分比越高，對手飛得越遠！</p>
+        <div class="hero-actions">
+          <button id="startGameBtn" class="btn-primary">開始遊戲</button>
+          <a href="products.html" class="btn-secondary">了解玩法</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="arena-preview"></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>遊戲特色</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🃏</div>
+          <h3>100 張卡牌</h3>
+          <p>隨機抽取手牌，按 1/2/3/4 使用，每張卡牌都有獨特效果。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>重力爆發</h3>
+          <p>攻擊積攢能量，能量滿後按 R 釋放專屬重力爆發技能。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌀</div>
+          <h3>重力反轉</h3>
+          <p>按 Q 反轉重力方向，打亂對手節奏，冷卻僅 3 秒。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💥</div>
+          <h3>連擊系統</h3>
+          <p>連續命中累積連擊，傷害加成越高，最高可達 2.5 倍。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>準備好踏入擂台了嗎？</h2>
+      <p>選擇你的角色、戰場與難度，開始你的百卡牌對決！</p>
+      <button id="startGameBtn2" class="btn-primary btn-large">開始遊戲</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 重力擂台 · 香港九龍旺角遊戲街 100 號</p>
+  </footer>
+
+  <!-- 遊戲全屏容器（預設隱藏） -->
+  <div id="gameContainer" class="game-container hidden">
+    <iframe id="gameFrame" src="about:blank" title="重力擂台遊戲"></iframe>
+    <button id="closeGameBtn" class="close-game-btn" aria-label="關閉遊戲">✕</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
